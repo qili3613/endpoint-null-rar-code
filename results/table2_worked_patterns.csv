@@ -1,0 +1,3 @@
+early_both,early_a_only,early_b_only,late_both,frozen_replay_pooled_pct,frozen_replay_score_pct,calibrated_score_pct,quota_bound_pct,inverse_normal_combination_pct,fixed_allocation_stratified_pct,conditional_error_pct,conditional_error_randomised_pct
+18,0,0,12,2.483071,2.106184,1.561174,1.466963,1.339111,1.627241,1.548677,2.500000
+18,9,0,3,4.623558,2.607282,1.857293,1.696803,1.181866,1.770861,1.770293,2.500000

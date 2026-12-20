@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Code for: When early outcomes drive response-adaptive randomisation. Limits of randomisation replay and stage stratification"
+authors:
+  - family-names: Li
+    given-names: Qingbin
+    orcid: "https://orcid.org/0009-0003-7882-1319"
+    affiliation: "University of Sydney"
+license: MIT
+version: 1.0.0
+date-released: 2026-12-21

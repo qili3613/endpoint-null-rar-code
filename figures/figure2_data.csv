@@ -1,0 +1,29 @@
+order,source,label,calibrated,quota_bound,combination,stratified_fixed_allocation,conditional_error,conditional_error_randomised
+1,Prespecified,"P2, trend, concordant, 5",8.411,6.757,5.647,8.030,7.639,10.162
+2,Prespecified,"P6, trend, late first, 5",8.558,7.290,5.739,8.163,7.772,10.285
+3,Prespecified,"P14, no trend, concordant, 5",8.808,7.217,5.877,8.262,7.883,10.652
+4,Prespecified,"P10, trend, early harm, 5",8.981,7.390,5.947,7.922,7.964,10.397
+5,Prespecified,"P18, no trend, late first, 5",9.031,7.658,5.964,8.396,8.007,10.766
+6,Prespecified,"P22, no trend, early harm, 5",9.089,7.678,6.030,8.051,8.071,10.847
+7,Prespecified,"P3, trend, concordant, 10",25.729,23.016,19.945,25.738,24.945,30.310
+8,Prespecified,"P11, trend, early harm, 10",27.403,24.090,21.001,25.545,25.820,31.110
+9,Prespecified,"P7, trend, late first, 10",27.780,25.202,21.151,26.491,26.224,31.370
+10,Prespecified,"P23, no trend, early harm, 10",29.243,26.285,22.502,27.513,27.403,33.406
+11,Prespecified,"P15, no trend, concordant, 10",29.380,25.405,21.562,27.640,26.652,32.887
+12,Prespecified,"P19, no trend, late first, 10",30.828,27.391,22.618,28.405,27.717,33.920
+13,Prespecified,"P4, trend, concordant, 15",58.503,53.842,49.583,58.007,56.592,63.392
+14,Prespecified,"P12, trend, early harm, 15",59.467,55.796,52.178,58.051,58.743,64.801
+15,Prespecified,"P8, trend, late first, 15",61.748,58.089,52.425,59.613,59.286,65.721
+16,Prespecified,"P16, no trend, concordant, 15",65.004,60.973,54.627,63.793,61.628,68.834
+17,Prespecified,"P24, no trend, early harm, 15",65.209,61.033,56.584,63.305,63.108,69.521
+18,Prespecified,"P20, no trend, late first, 15",68.541,64.576,57.781,65.693,64.526,70.954
+19,Benchmark,"B6, 40 B deaths in cohort 2, benefit 5",7.900,6.231,5.513,7.869,7.429,10.000
+20,Benchmark,"B17, 30 B deaths in cohort 2, benefit 5",8.104,6.700,5.721,8.080,7.705,10.486
+21,Benchmark,"B7, 40 B deaths in cohort 2, benefit 5",8.143,6.514,5.642,7.773,7.563,10.086
+22,Benchmark,"B18, 30 B deaths in cohort 2, benefit 5",8.368,6.900,5.781,8.050,7.731,10.580
+23,Benchmark,"B4, 40 B deaths in cohort 2, benefit 5",8.836,7.302,5.811,8.035,7.791,10.321
+24,Benchmark,"B15, 30 B deaths in cohort 2, benefit 5",9.105,7.490,5.910,8.110,7.969,10.802
+25,Benchmark,"B11, 40 B deaths in cohort 2, benefit 10",23.302,20.773,19.217,24.689,23.942,29.475
+26,Benchmark,"B22, 30 B deaths in cohort 2, benefit 10",27.323,23.625,20.846,26.677,25.780,31.963
+27,Benchmark,"B8, 40 B deaths in cohort 2, benefit 10",28.354,24.883,21.154,26.440,26.190,31.331
+28,Benchmark,"B19, 30 B deaths in cohort 2, benefit 10",30.580,27.245,22.593,28.303,27.761,33.868

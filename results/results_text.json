@@ -1,0 +1,42 @@
+{
+ "prespecified_null_calibrated_range": [
+  1.561174,
+  2.036347
+ ],
+ "prespecified_null_combination_range": [
+  1.114853,
+  1.339111
+ ],
+ "prespecified_power_calibrated_range": [
+  8.411155,
+  68.541091
+ ],
+ "mean_gain_over_better_simple": 2.8901741666666667,
+ "gain_range": [
+  1.2679389999999993,
+  4.660264000000005
+ ],
+ "gains_below_2_points": 6,
+ "mean_gain_over_combination": 6.363997444444446,
+ "mean_gain_over_conditional_error": 1.7629091666666676,
+ "mean_gain_over_fixed_allocation": 1.2830037222222226,
+ "fixed_allocation_ahead_prespecified": [
+  "P3"
+ ],
+ "mean_randomised_gain": 3.201264111111111,
+ "distinct_benefit_scenarios": 28,
+ "calibrated_beats": {
+  "quota_bound": 28,
+  "combination": 28,
+  "conditional_error": 27,
+  "fixed_allocation": 26
+ },
+ "randomised_beats_calibrated": 28,
+ "conditional_error_ahead": [
+  "B11"
+ ],
+ "fixed_allocation_ahead": [
+  "P3",
+  "B11"
+ ]
+}

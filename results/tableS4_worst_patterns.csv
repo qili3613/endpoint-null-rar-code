@@ -1,0 +1,9 @@
+cohort1_deaths,cohort2_deaths,test,max_rejection_pct,early_both,early_a_only,early_b_only,late_both
+30,30,calibrated_score,2.476799,1,0,0,29
+30,30,quota_bound,2.246607,0,0,0,30
+30,30,inverse_normal_combination,1.377132,0,9,21,0
+30,30,fixed_allocation_stratified,2.369869,26,0,0,4
+30,40,calibrated_score,2.448979,0,0,0,30
+30,40,quota_bound,1.886280,0,19,11,0
+30,40,inverse_normal_combination,1.361483,4,0,0,26
+30,40,fixed_allocation_stratified,2.357961,1,0,0,29

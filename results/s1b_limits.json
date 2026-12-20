@@ -1,0 +1,9 @@
+{
+ "limit_equal_mortality_pct": 2.6076562300890878,
+ "limit_cohort2_40pct_direct": 2.609518918378889,
+ "limit_cohort2_40pct_plackett": 2.6095189183847114,
+ "routes_agree_within": 5.822453630344171e-12,
+ "settings_checked": 108,
+ "largest_gap_between_routes": 1.1641354547009541e-11,
+ "threshold_rule_pct": 2.606283802736623
+}

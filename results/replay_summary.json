@@ -1,0 +1,22 @@
+{
+ "n_patterns": 5456,
+ "worst_pooled_pattern": [
+  5,
+  25,
+  0,
+  0
+ ],
+ "tie_cutoff_x": 13,
+ "patterns": {
+  "18,0,0,12": {
+   "frozen_pooled": 2.483070707739927,
+   "frozen_score": 2.106183666090296,
+   "calibrated": 1.5611743405776892
+  },
+  "18,9,0,3": {
+   "frozen_pooled": 4.62355798957086,
+   "frozen_score": 2.6072820674331596,
+   "calibrated": 1.8572934814686848
+  }
+ }
+}
